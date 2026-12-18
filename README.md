@@ -1,4 +1,4 @@
-# ATA 解锁工具（ATA Unlock Tool）
+# Hikvision IoT HDD Unlock（ATA 解锁工具）
 
 一款运行在 Windows 上的硬盘 ATA 安全口令处理工具。输入正确口令即可解锁硬盘，也可以永久清除口令、对硬盘重新分区。
 支持海康IoT加密盘解锁成普通硬盘。
@@ -6,6 +6,8 @@
 - 运行平台：Windows 10 / 11（64 位）
 - 程序文件：`ata_unlock_v.exe`
 - 当前版本：1.2.2.0
+
+> 搜索关键词：Hikvision IoT HDD Unlock、海康 IoT 硬盘解锁、硬盘 ATA 口令解锁、HDD password unlock、SATA password unlock、USB 硬盘盒解锁、SAT16 / SAT12 透传、SAS 卡解锁、ATA unlock tool。
 
 ---
 
@@ -108,3 +110,9 @@
 
 - 微信：`lvyinchao200`
 - 也可以点击程序内的“联系作者”查看二维码
+
+---
+
+## 九、关键词 / Keywords
+
+`Hikvision IoT HDD Unlock` `海康 IoT 硬盘解锁` `硬盘 ATA 口令解锁` `HDD password unlock` `SATA password unlock` `USB HDD unlock` `SAT16` `SAT12` `SAS unlock` `ATA unlock tool` `硬盘口令清除` `一键分区` `Windows 10` `Windows 11`
